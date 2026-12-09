@@ -112,6 +112,9 @@ x-casaos:
       per-app update policies, targeted verification, update installation, backup
       and restore workflows, and runtime information.
 
+      Version 0.3.433 reduces CPU usage in ZimaOS testing by avoiding repeated
+      Compose metadata requests. Optional snowfall is available in December.
+
       When Update Monitor updates itself, an open browser page detects the new
       backend version and reloads automatically with cache busting.
 
@@ -128,6 +131,9 @@ x-casaos:
       Selbst gehostetes Docker Update Dashboard für ZimaOS mit Image und
       Versionsprüfung, Richtlinien pro App, gezielter Verifizierung,
       Update Installation, Backup und Wiederherstellung sowie Laufzeitinformationen.
+
+      Version 0.3.433 senkt die CPU-Last im ZimaOS-Test durch weniger Abfragen
+      von Compose-Metadaten. Im Dezember ist optionaler Schneefall verfügbar.
 
       Wenn Update Monitor sich selbst aktualisiert, erkennt eine geöffnete
       Browser Seite die neue Backend Version und lädt sich automatisch neu.
@@ -157,8 +163,8 @@ x-casaos:
   category: Others
   architectures:
     - amd64
-  version: "0.3.429"
-  update_at: "2026-10-22"
+  version: "0.3.433"
+  update_at: "2026-12-09"
   repo: https://github.com/isanto1306/Update-Monitor
   support: https://github.com/isanto1306/Update-Monitor/issues
   docs: https://github.com/isanto1306/Update-Monitor#readme
