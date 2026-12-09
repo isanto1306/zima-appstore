@@ -4,7 +4,7 @@ services:
   update-monitor:
     container_name: update-monitor
     hostname: update-monitor
-    image: ghcr.io/isanto1306/update-monitor:latest@sha256:898a84a2f05fed7a4cb946930af4f52dfb7eaa8cc88ed94c0d96eebf88d94093
+    image: ghcr.io/isanto1306/update-monitor:latest@sha256:a15d2c618506526ece1668b1708ea1de122c380c4bb39fe1a07d002c207b42f9
     restart: unless-stopped
     init: true
 
@@ -57,4 +57,4 @@ x-casaos:
   title:
     en_US: Update Monitor
     de_DE: Update Monitor
-  version: "0.3.429"
+  version: "0.3.433"
