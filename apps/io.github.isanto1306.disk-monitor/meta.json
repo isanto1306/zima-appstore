@@ -9,7 +9,7 @@
     "/apps/io.github.isanto1306.disk-monitor/assets/screenshot-6-smart-history.webp"
   ],
   "tagline": "Storage, SMART and disk activity monitoring for ZimaOS/Linux",
-  "description": "Self-hosted disk monitoring dashboard with SMART health, temperature,\nstandby state, activity and RAID information.\\n      Includes a clearly labeled DDownload affiliate disclosure.\n\n**Before installation:** Use **Custom install → Advanced (show more)** and\nreplace all security placeholders before starting Disk Monitor for the\nfirst time. Set your own `DISK_MONITOR_USERNAME`, choose a\n`DISK_MONITOR_PASSWORD` with at least 12 characters, and generate a unique\n`DISK_MONITOR_SESSION_SECRET` with at least 32 characters. Do not install\nthe app with the `CHANGE_ME_...` values unchanged.\n\nLeave `DISK_MONITOR_SESSION_HTTPS_ONLY` set to `false` for normal local\nHTTP access. Set it to `true` only when Disk Monitor is served exclusively\nover HTTPS.\n\n**Screenshots**\n\n![Disk Monitor dashboard](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-1-dashboard.webp)\n\n![Drive details](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-2-drive-details.webp)\n\n![USB standby drive details](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-3-usb-standby.webp)\n\n![SMART Check](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-4-smart-check.webp)\n\n![Advanced SMART data](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-5-smart-details.webp)\n\n![SMART history](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-6-smart-history.webp)\n",
+  "description": "Self-hosted disk monitoring dashboard with SMART health, temperature,\nstandby state, activity and RAID information.\nIncludes a clearly labeled DDownload affiliate disclosure.\n\n**What's new in 0.32.107**\n\n- Open System Analysis to review CPU, RAM, swap, I/O waits, memory and I/O pressure, FFmpeg activity, selected services and drive throughput. Samples are stored locally every minute for up to 90 days. All five time ranges refresh while the window is visible.\n- Inspect CPU, GPU and memory modules. The motherboard info button shows BIOS, PCIe, SATA, M.2, USB, Ethernet speeds, fans and temperatures where supported. Firmware port counts can include internal connections.\n- Review CPU package and RAM energy and estimated costs using your saved tariff. RAM power is identified as measured, estimated or manual. You can also disable it. Sensor coverage varies and values can overlap.\n- Choose Performance test beside SMART history to measure sequential read speed. Confirmation is required because a sleeping drive will wake. The optional write test uses a temporary file on a supported single-drive volume and requires 1,152 MiB free.\n- Includes metric explanations, fixed controls, improved scrolling, aligned SMART buttons and clearer error messages in German, English, French, Portuguese and Spanish. Invalid process names and faulty sensor readings no longer interrupt the entire sample.\n\n**Before installation:** Use **Custom install → Advanced (show more)** and\nreplace all security placeholders before starting Disk Monitor for the\nfirst time. Set your own `DISK_MONITOR_USERNAME`, choose a\n`DISK_MONITOR_PASSWORD` with at least 12 characters, and generate a unique\n`DISK_MONITOR_SESSION_SECRET` with at least 32 characters. Do not install\nthe app with the `CHANGE_ME_...` values unchanged.\n\nLeave `DISK_MONITOR_SESSION_HTTPS_ONLY` set to `false` for normal local\nHTTP access. Set it to `true` only when Disk Monitor is served exclusively\nover HTTPS.\n\n**Screenshots**\n\n![Disk Monitor dashboard](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-1-dashboard.webp)\n\n![Drive details](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-2-drive-details.webp)\n\n![USB standby drive details](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-3-usb-standby.webp)\n\n![SMART Check](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-4-smart-check.webp)\n\n![Advanced SMART data](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-5-smart-details.webp)\n\n![SMART history](https://raw.githubusercontent.com/isanto1306/zima-appstore/main/Apps/DiskMonitor/screenshot-6-smart-history.webp)\n",
   "tips": {
     "before_install": "Use Custom install → Advanced (show more) before the first start. Change DISK_MONITOR_USERNAME, set a password with at least 12 characters, and generate a unique session secret with at least 32 characters. Do not leave any CHANGE_ME_... placeholder unchanged."
   },
@@ -19,19 +19,19 @@
   "architectures": [
     "amd64"
   ],
-  "update_at": "2026-11-28",
+  "update_at": "2026-12-15",
   "repo": "https://github.com/isanto1306/Disk-Monitor",
   "support": "https://github.com/isanto1306/Disk-Monitor/issues",
   "docs": "https://github.com/isanto1306/Disk-Monitor#readme",
   "title": "Disk Monitor",
   "base_url": "https://isanto1306.github.io/zima-appstore",
   "id": "io.github.isanto1306.disk-monitor",
-  "version": "0.32.106",
+  "version": "0.32.107",
   "categories": [
     "others"
   ],
   "min_memory": 268435456,
   "min_image_size": {
-    "amd64": 36393516
+    "amd64": 37771657
   }
 }
